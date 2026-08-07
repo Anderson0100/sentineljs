@@ -1,0 +1,45 @@
+# ========================================
+# SentinelJS - Arquivos ignorados pelo Git
+# ========================================
+
+# Dependências (recriadas com npm install)
+node_modules/
+
+# Variáveis de ambiente (contêm segredos!)
+.env
+.env.local
+.env.*.local
+
+# Arquivos de build (código compilado)
+dist/
+build/
+.next/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editores e IDEs
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# Testes
+coverage/
+
+# Docker (volumes locais)
+postgres-data/
+
+# Prisma
+prisma/*.db
+prisma/*.db-journal
+
+# Turbo
+.turbo/
