@@ -1,0 +1,24 @@
+{
+  "name": "sentineljs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Plataforma defensiva de monitoramento de segurança (mini-SIEM)",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\""
+  },
+  "devDependencies": {
+    "prettier": "^3.9.6",
+    "turbo": "^2.10.8"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
